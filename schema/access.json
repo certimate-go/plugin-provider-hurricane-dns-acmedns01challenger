@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "hurricane-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "tokens",
+        "valueType": "text",
+        "labelKey": "plugin.hurricane-dns.access.tokens",
+        "required": true
+      }
+    ]
+  }
+}

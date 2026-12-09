@@ -1,0 +1,6 @@
+{
+  "plugin.hurricane-dns.name": "Hurricane Electric DNS",
+  "plugin.hurricane-dns.description": "ACME DNS-01 via Hurricane Electric DNS.",
+  "plugin.hurricane-dns.access.tokens": "TXT record names and tokens",
+  "plugin.hurricane-dns.config.httpTimeout": "API request timeout in seconds"
+}

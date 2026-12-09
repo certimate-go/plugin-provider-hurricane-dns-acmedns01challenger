@@ -1,0 +1,6 @@
+{
+  "plugin.hurricane-dns.name": "Hurricane Electric DNS",
+  "plugin.hurricane-dns.description": "通过 Hurricane Electric DNS 完成 ACME DNS-01 验证。",
+  "plugin.hurricane-dns.access.tokens": "令牌",
+  "plugin.hurricane-dns.config.httpTimeout": "HTTP 超时"
+}
